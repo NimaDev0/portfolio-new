@@ -1,0 +1,454 @@
+<!doctype html>
+<!-- یعنی اگر کاربر نخواهد انیمیشن و حرکت زیاد ببیند، اسکرول سایت را معمولی کن. -->
+<html lang="fa" dir="rtl" class="scroll-smooth motion-reduce:scroll-auto">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./src/output.css" />
+    <title>وب سایت شخصی</title>
+  </head>
+  <body
+    class="bg-zinc-50 text-zinc-600 antialiased dark:bg-zinc-950 dark:text-zinc-400"
+  >
+    <!-- <a
+      href="#main"
+      class="sr-only focus:not-sr-only focus:absolute focus:start-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-teal-700 focus:px-4 focus:py-2 focus:text-white"
+      >پرش به محتوا</a
+    > -->
+
+    <!-- ===== HEADER ===== -->
+    <header
+      class="sticky z-40 border-b border-zinc-200/70 bg-zinc-50/80 backdrop-blur-md dark:border-zinc-800/70 dark:bg-zinc-950/80">
+      <nav
+        aria-label="منوی اصلی"
+        class="mx-auto flex h-16 max-w-5xl items-center justify-between px-4 sm:px-6">
+        <!-- Logo -->
+        <a
+          href="#"
+          class="flex items-center gap-2 font-extrabold text-zinc-900 dark:text-zinc-50"
+        >
+          <span
+            class="flex h-9 w-9 items-center justify-center rounded-full bg-teal-700 text-white dark:bg-teal-300 dark:text-teal-950"
+            >آ</span
+          >
+          <span class="hidden sm:inline">آرمان کاظمی</span>
+        </a>
+
+        <!-- Manu -->
+        <ul class="flex items-center gap-3 text-sm font-medium sm:gap-7">
+          <li>
+            <a
+              href="#about"
+              class="transition hover:text-teal-700 dark:hover:text-teal-300"
+              >درباره</a
+            >
+          </li>
+          <li>
+            <a
+              href="#skills"
+              class="transition hover:text-teal-700 dark:hover:text-teal-300"
+              >مهارت‌ها</a
+            >
+          </li>
+          <li>
+            <a
+              href="#projects"
+              class="transition hover:text-teal-700 dark:hover:text-teal-300"
+              >پروژه‌ها</a
+            >
+          </li>
+          <li>
+            <a
+              href="#contact"
+              class="rounded-full bg-zinc-900 px-3 py-1.5 text-white transition hover:bg-teal-700 sm:px-4 sm:py-2 dark:bg-zinc-100 dark:text-zinc-900 dark:hover:bg-teal-300"
+              >تماس</a
+            >
+          </li>
+          <!-- دکمه‌ی تم: یک چک‌باکس مخفی + برچسب (label) به‌جای JavaScript -->
+          <button id="theme"
+            class="flex h-9 w-9 cursor-pointer items-center justify-center rounded-full border border-zinc-300 text-zinc-700 transition hover:bg-zinc-200 dark:border-zinc-700 dark:text-zinc-200 dark:hover:bg-zinc-800">
+           <span class="moon text-xl">🌙</span>
+           <span class="sun text-xl">☀️</span>
+        </button>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- ===== Main ===== -->
+
+    <main id="main">
+      <!-- ===== Hero Section ==== -->
+      <section class="relative overflow-hidden">
+        <!-- Shape Top -->
+        <div
+          aria-hidden="true"
+          class="pointer-events-none absolute -top-20 inset-e-0 h-72 w-72 rounded-full bg-teal-300/30 blur-3xl dark:bg-teal-500/10"
+        ></div>
+
+        <!-- Shape Bottom -->
+        <div
+          aria-hidden="true"
+          class="pointer-events-none absolute bottom-0 start-0 h-56 w-56 rounded-full bg-cyan-300/20 blur-3xl dark:bg-cyan-500/10"
+        ></div>
+
+        <!-- Hero -->
+        <div
+          class="relative mx-auto grid max-w-5xl items-center gap-12 px-4 py-16 sm:px-6 sm:py-24 lg:grid-cols-2">
+          <div>
+            <p
+              class="inline-flex items-center gap-2 rounded-full border border-zinc-200 bg-white px-3 py-1 text-xs font-medium dark:border-zinc-800 dark:bg-zinc-900"
+            >
+              <span class="h-2 w-2 rounded-full bg-emerald-500"></span>
+              آماده همکاری در پروژه‌های جدید
+            </p>
+            <h1
+              class="mt-6 text-4xl font-extrabold leading-snug text-zinc-900 sm:text-5xl lg:text-6xl dark:text-zinc-50"
+            >
+              وب‌سایت‌هایی سریع، ساده و دقیق می‌سازم.
+            </h1>
+            <p class="mt-6 max-w-md leading-8 sm:text-lg sm:leading-9">
+              من آرمان کاظمی هستم، توسعه‌دهنده وب و طراح رابط کاربری. از طرح
+              اولیه تا کد نهایی، جزئیات را جدی می‌گیرم.
+            </p>
+            <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+              <a
+                href="#projects"
+                class="rounded-xl bg-teal-700 px-6 py-3 text-center text-sm font-medium text-white shadow-lg shadow-teal-700/20 transition hover:bg-teal-600 dark:bg-teal-400 dark:text-teal-950 dark:shadow-none dark:hover:bg-teal-300"
+                >مشاهده پروژه‌ها</a
+              >
+              <a
+                href="#contact"
+                class="rounded-xl border border-zinc-300 px-6 py-3 text-center text-sm font-medium text-zinc-700 transition hover:bg-white dark:border-zinc-700 dark:text-zinc-200 dark:hover:bg-zinc-900"
+                >تماس با من</a
+              >
+            </div>
+            <ul class="mt-8 flex gap-5 text-sm">
+              <li><a href="#" class="link">GitHub</a></li>
+              <li><a href="#" class="link">لینکدین</a></li>
+              <li><a href="#" class="link">دانلود رزومه</a></li>
+            </ul>
+          </div>
+
+          <!-- Img -->
+          <div>
+            <img
+              class="drop-shadow-[5px_5px_20px] drop-shadow-violet-600/50 rounded-tr-[50px] rounded-bl-[50px] backdrop"
+              src="./image/1.png"
+              alt="avatar"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== درباره من ===== -->
+      <section id="about" class="wrap">
+        <h2 class="title">درباره من</h2>
+        <div class="mt-8 grid gap-12 lg:grid-cols-2">
+          <div>
+            <p class="leading-8">
+              پنج سال است که وب‌سایت و اپلیکیشن وب می‌سازم؛ از صفحه‌های معرفی
+              ساده تا داشبوردهای پیچیده. باور دارم رابط خوب یعنی کاربر برای
+              رسیدن به هدفش نیازی به فکر کردن نداشته باشد.
+            </p>
+            <p class="mt-4 leading-8">
+              علاقه‌ام ساده‌سازی است: کد ساده‌تر، طراحی ساده‌تر و مسیر کوتاه‌تر.
+              بیرون از کار، مقاله‌ی فنی می‌نویسم و در پروژه‌های متن‌باز مشارکت
+              می‌کنم.
+            </p>
+            <dl
+              class="card mt-6 divide-y divide-zinc-200 px-5 text-sm dark:divide-zinc-800"
+            >
+              <div class="flex justify-between py-3">
+                <dt>محل کار</dt>
+                <dd class="head">تهران، دورکاری و حضوری</dd>
+              </div>
+              <div class="flex justify-between py-3">
+                <dt>زبان</dt>
+                <dd class="head">فارسی و انگلیسی</dd>
+              </div>
+              <div class="flex justify-between py-3">
+                <dt>تمرکز</dt>
+                <dd class="head">فرانت‌اند و تجربه کاربری</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div>
+            <h3 class="head">مسیر حرفه‌ای</h3>
+            <ol
+              class="mt-6 space-y-7 border-s border-zinc-300 dark:border-zinc-700"
+            >
+              <li class="relative ps-6">
+                <span
+                  class="absolute -start-1.5 top-2 h-3 w-3 rounded-full bg-teal-600 dark:bg-teal-300"
+                ></span>
+                <h4 class="head">توسعه‌دهنده ارشد فرانت‌اند</h4>
+                <p class="text-sm">شرکت نمونه، از ۱۴۰۲ تاکنون</p>
+                <p class="mt-1 leading-7">
+                  رهبری تیم رابط کاربری و ساخت سیستم طراحی مشترک.
+                </p>
+              </li>
+              <li class="relative ps-6">
+                <span
+                  class="absolute -start-1.5 top-2 h-3 w-3 rounded-full bg-zinc-400 dark:bg-zinc-600"
+                ></span>
+                <h4 class="head">توسعه‌دهنده وب</h4>
+                <p class="text-sm">استودیو پیکسل، ۱۴۰۰ تا ۱۴۰۲</p>
+                <p class="mt-1 leading-7">
+                  ساخت ده‌ها وب‌سایت شرکتی و فروشگاهی برای مشتریان مختلف.
+                </p>
+              </li>
+              <li class="relative ps-6">
+                <span
+                  class="absolute -start-1.5 top-2 h-3 w-3 rounded-full bg-zinc-400 dark:bg-zinc-600"
+                ></span>
+                <h4 class="head">فریلنسر</h4>
+                <p class="text-sm">۱۳۹۸ تا ۱۴۰۰</p>
+                <p class="mt-1 leading-7">
+                  شروع مسیر با پروژه‌های کوچک و یادگیری مداوم.
+                </p>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== مهارت‌ها ===== -->
+      <section id="skills" class="band">
+        <div class="wrap">
+          <h2 class="title">مهارت‌ها</h2>
+          <dl
+            class="mt-8 divide-y divide-zinc-200 border-y border-zinc-200 dark:divide-zinc-800 dark:border-zinc-800"
+          >
+            <div class="flex flex-col gap-1 py-5 sm:flex-row sm:gap-8">
+              <dt class="head sm:w-40">فرانت‌اند</dt>
+              <dd class="leading-8">
+                HTML5، CSS3، Tailwind CSS و JavaScript؛ صفحه‌هایی سریع،
+                ریسپانسیو و در دسترس.
+              </dd>
+            </div>
+            <div class="flex flex-col gap-1 py-5 sm:flex-row sm:gap-8">
+              <dt class="head sm:w-40">فریم‌ورک</dt>
+              <dd class="leading-8">
+                React، Next.js و Vue برای اپلیکیشن‌هایی که باید رشد کنند.
+              </dd>
+            </div>
+            <div class="flex flex-col gap-1 py-5 sm:flex-row sm:gap-8">
+              <dt class="head sm:w-40">طراحی</dt>
+              <dd class="leading-8">
+                Figma، سیستم طراحی و جزئیات رابط کاربری؛ از طرح اولیه تا کد.
+              </dd>
+            </div>
+            <div class="flex flex-col gap-1 py-5 sm:flex-row sm:gap-8">
+              <dt class="head sm:w-40">کیفیت</dt>
+              <dd class="leading-8">
+                دسترس‌پذیری، سئوی فنی و سنجش عملکرد با Lighthouse.
+              </dd>
+            </div>
+            <div class="flex flex-col gap-1 py-5 sm:flex-row sm:gap-8">
+              <dt class="head sm:w-40">ابزار</dt>
+              <dd class="leading-8">
+                Git، GitHub، Vite و کار تیمی با Jira و Slack.
+              </dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <!-- ===== پروژه‌ها ===== -->
+      <section id="projects" class="wrap">
+        <h2 class="title">پروژه‌های منتخب</h2>
+        <div class="mt-8 grid gap-6 md:grid-cols-2">
+          <article
+            class="card overflow-hidden transition hover:shadow-xl dark:hover:shadow-none"
+          >
+            <div
+              class="flex h-32 items-end bg-gradient-to-br from-emerald-600 to-teal-500 p-5 dark:from-emerald-800 dark:to-teal-900"
+            >
+              <span class="text-2xl font-extrabold text-white/90">داشبورد</span>
+            </div>
+            <div class="p-6">
+              <h3 class="text-lg font-bold text-zinc-900 dark:text-zinc-50">
+                داشبورد مدیریت
+              </h3>
+              <p class="mt-3 leading-8">
+                پنل مدیریتی با جدول، نمودار و پشتیبانی کامل از حالت تاریک.
+              </p>
+              <ul class="mt-4 flex flex-wrap gap-2">
+                <li class="tag">React</li>
+                <li class="tag">Tailwind CSS</li>
+              </ul>
+              <a href="#" class="link mt-5 inline-block">مشاهده پروژه</a>
+            </div>
+          </article>
+
+          <article
+            class="card overflow-hidden transition hover:shadow-xl dark:hover:shadow-none"
+          >
+            <div
+              class="flex h-32 items-end bg-gradient-to-br from-cyan-600 to-sky-500 p-5 dark:from-cyan-800 dark:to-sky-900"
+            >
+              <span class="text-2xl font-extrabold text-white/90">شرکتی</span>
+            </div>
+            <div class="p-6">
+              <h3 class="text-lg font-bold text-zinc-900 dark:text-zinc-50">
+                وب‌سایت شرکتی
+              </h3>
+              <p class="mt-3 leading-8">
+                سایت معرفی شرکت با ساختار ساده، سئوی فنی و دسترس‌پذیری بالا.
+              </p>
+              <ul class="mt-4 flex flex-wrap gap-2">
+                <li class="tag">HTML</li>
+                <li class="tag">CSS</li>
+              </ul>
+              <a href="#" class="link mt-5 inline-block">مشاهده پروژه</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ===== روند همکاری (یک توالی واقعی، پس شماره‌گذاری منطقی است) ===== -->
+      <section class="band">
+        <div class="wrap">
+          <h2 class="title">روند همکاری</h2>
+          <ol class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            <li class="box">
+              <span
+                class="flex h-8 w-8 items-center justify-center rounded-full bg-teal-700 text-sm font-bold text-white dark:bg-teal-300 dark:text-teal-950"
+                >۱</span
+              >
+              <h3 class="head mt-4">گفت‌وگو</h3>
+              <p class="mt-2 text-sm leading-7">
+                نیاز، مخاطب و هدف پروژه را با هم روشن می‌کنیم.
+              </p>
+            </li>
+            <li class="box">
+              <span
+                class="flex h-8 w-8 items-center justify-center rounded-full bg-teal-700 text-sm font-bold text-white dark:bg-teal-300 dark:text-teal-950"
+                >۲</span
+              >
+              <h3 class="head mt-4">طراحی</h3>
+              <p class="mt-2 text-sm leading-7">
+                نمونه‌ی اولیه را می‌سازم و بعد از تأیید شما جلو می‌رویم.
+              </p>
+            </li>
+            <li class="box">
+              <span
+                class="flex h-8 w-8 items-center justify-center rounded-full bg-teal-700 text-sm font-bold text-white dark:bg-teal-300 dark:text-teal-950"
+                >۳</span
+              >
+              <h3 class="head mt-4">پیاده‌سازی</h3>
+              <p class="mt-2 text-sm leading-7">
+                کدنویسی تمیز و تست روی دستگاه‌های مختلف، با گزارش پیشرفت هفتگی.
+              </p>
+            </li>
+            <li class="box">
+              <span
+                class="flex h-8 w-8 items-center justify-center rounded-full bg-teal-700 text-sm font-bold text-white dark:bg-teal-300 dark:text-teal-950"
+                >۴</span
+              >
+              <h3 class="head mt-4">تحویل</h3>
+              <p class="mt-2 text-sm leading-7">
+                تحویل کامل پروژه و یک ماه پشتیبانی رایگان.
+              </p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ===== پرسش‌های متداول (details بدون JavaScript باز و بسته می‌شود) ===== -->
+      <section class="wrap max-w-3xl">
+        <h2 class="title">پرسش‌های متداول</h2>
+        <div class="mt-8 space-y-3">
+          <details class="card p-5 open:shadow-md dark:open:shadow-none">
+            <summary class="head cursor-pointer marker:text-teal-600">
+              یک پروژه معمولاً چقدر طول می‌کشد؟
+            </summary>
+            <p class="mt-3 leading-8">
+              صفحه‌ی معرفی بین یک تا دو هفته و وب‌سایت کامل بین چهار تا شش هفته
+              زمان می‌برد؛ زمان دقیق بعد از گفت‌وگوی اول مشخص می‌شود.
+            </p>
+          </details>
+          <details class="card p-5 open:shadow-md dark:open:shadow-none">
+            <summary class="head cursor-pointer marker:text-teal-600">
+              هزینه چگونه تعیین می‌شود؟
+            </summary>
+            <p class="mt-3 leading-8">
+              بر اساس حجم کار و پیچیدگی پروژه. بعد از شنیدن نیازتان، یک پیشنهاد
+              شفاف و ثابت می‌دهم؛ بدون هزینه‌ی پنهان.
+            </p>
+          </details>
+          <details class="card p-5 open:shadow-md dark:open:shadow-none">
+            <summary class="head cursor-pointer marker:text-teal-600">
+              بعد از تحویل هم پشتیبانی دارید؟
+            </summary>
+            <p class="mt-3 leading-8">
+              بله، یک ماه پشتیبانی رایگان برای رفع اشکال دارید و بعد از آن
+              می‌توانیم قرارداد نگهداری ماهانه ببندیم.
+            </p>
+          </details>
+        </div>
+      </section>
+
+      <!-- ===== تماس ===== -->
+      <section
+        id="contact"
+        class="mx-auto max-w-5xl px-4 pb-16 sm:px-6 sm:pb-24"
+      >
+        <div
+          class="rounded-3xl bg-teal-700 px-6 py-12 text-center sm:px-12 dark:border dark:border-teal-900 dark:bg-teal-950"
+        >
+          <h2 class="text-2xl font-extrabold text-white sm:text-3xl">
+            پروژه‌ای در ذهن دارید؟
+          </h2>
+          <p
+            class="mx-auto mt-4 max-w-md leading-8 text-teal-50 dark:text-teal-100/80"
+          >
+            برای همکاری یا مشاوره ایمیل بزنید. معمولاً ظرف یک روز کاری پاسخ
+            می‌دهم.
+          </p>
+          <a
+            href="mailto:hello@example.com"
+            class="mt-8 inline-block rounded-xl bg-white px-6 py-3 text-sm font-medium text-teal-800 transition hover:bg-teal-50 dark:bg-teal-300 dark:text-teal-950 dark:hover:bg-teal-200"
+            ><span dir="ltr">hello@example.com</span></a
+          >
+          <ul
+            class="mt-8 flex justify-center gap-6 text-sm text-teal-100 dark:text-teal-200/80"
+          >
+            <li>
+              <a
+                href="#"
+                class="underline-offset-4 hover:text-white hover:underline"
+                >GitHub</a
+              >
+            </li>
+            <li>
+              <a
+                href="#"
+                class="underline-offset-4 hover:text-white hover:underline"
+                >لینکدین</a
+              >
+            </li>
+            <li>
+              <a
+                href="#"
+                class="underline-offset-4 hover:text-white hover:underline"
+                >تلگرام</a
+              >
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===== Footer ===== -->
+    <footer
+      class="border-t border-zinc-200 py-8 text-center text-sm dark:border-zinc-800"
+    >
+      <p>© ۱۴۰۵ آرمان کاظمی. ساخته‌شده با HTML و Tailwind CSS.</p>
+      <p class="mt-2"><a href="#" class="link">بازگشت به بالا</a></p>
+    </footer>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
